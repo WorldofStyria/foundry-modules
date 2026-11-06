@@ -1,0 +1,46 @@
+{
+  "id": "styria-isle-beyond-the-mist",
+  "title": "World of Styria: The Isle Beyond the Mist",
+  "description": "A Styria campaign adventure for characters of levels 1 through 7, set in the Mist Shrouded Isles.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14.369",
+    "verified": "14.369"
+  },
+  "authors": [
+    {
+      "name": "Sutton J. Moore"
+    }
+  ],
+  "packs": [
+    {
+      "name": "isle-beyond-the-mist",
+      "label": "The Isle Beyond the Mist",
+      "path": "packs/isle-beyond-the-mist",
+      "type": "Adventure",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "8.6.1",
+          "verified": "8.6.1"
+        }
+      }
+    ]
+  },
+  "url": "https://github.com/WorldofStyria/foundry-modules",
+  "manifest": "https://raw.githubusercontent.com/WorldofStyria/foundry-modules/main/manifests/styria-isle-beyond-the-mist/module.json",
+  "download": "https://github.com/WorldofStyria/foundry-modules/releases/download/styria-isle-beyond-the-mist-v1.0.0/styria-isle-beyond-the-mist-v1.0.0.zip",
+  "license": "LICENSE.txt",
+  "readme": "README.md",
+  "changelog": "https://github.com/WorldofStyria/foundry-modules/releases/tag/styria-isle-beyond-the-mist-v1.0.0"
+}
