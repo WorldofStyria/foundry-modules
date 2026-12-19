@@ -1,0 +1,85 @@
+{
+  "id": "styria-beneath-shifting-sands",
+  "title": "World of Styria: Beneath the Shifting Sands",
+  "description": "A free World of Styria adventure for Pathfinder Second Edition.",
+  "version": "0.4.4",
+  "authors": [
+    {
+      "name": "Sutton J. Moore"
+    }
+  ],
+  "compatibility": {
+    "maximum": "14.369",
+    "verified": "14.369",
+    "minimum": "14.369"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "8.6.1",
+          "verified": "8.6.1",
+          "maximum": "8.6.1"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/runtime.mjs"
+  ],
+  "packs": [
+    {
+      "name": "adventure",
+      "label": "Beneath the Shifting Sands",
+      "path": "packs/adventure",
+      "type": "Adventure",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "label": "Beneath the Shifting Sands \u00c2\u00b7 Credits and Licensing",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "type": "JournalEntry",
+      "path": "packs/credits",
+      "name": "credits"
+    },
+    {
+      "name": "gm-library",
+      "label": "Beneath the Shifting Sands \u00c2\u00b7 GM Library",
+      "path": "packs/gm-library",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "community",
+      "label": "Beneath the Shifting Sands \u00c2\u00b7 Living Styria",
+      "path": "packs/community",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "url": "https://github.com/WorldofStyria/foundry-modules",
+  "manifest": "https://raw.githubusercontent.com/WorldofStyria/foundry-modules/main/manifests/styria-beneath-shifting-sands/module.json",
+  "download": "https://github.com/WorldofStyria/foundry-modules/releases/download/styria-beneath-shifting-sands-v0.4.4/styria-beneath-shifting-sands-v0.4.4.zip",
+  "license": "LICENSE.txt",
+  "readme": "README.md",
+  "changelog": "https://github.com/WorldofStyria/foundry-modules/releases/tag/styria-beneath-shifting-sands-v0.4.4"
+}
