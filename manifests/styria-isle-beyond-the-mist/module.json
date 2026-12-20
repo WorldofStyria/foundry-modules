@@ -2,7 +2,7 @@
   "id": "styria-isle-beyond-the-mist",
   "title": "World of Styria: The Isle Beyond the Mist",
   "description": "A Styria campaign adventure for characters of levels 1 through 7, set in the Mist Shrouded Isles.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": {
     "minimum": "14.369",
     "verified": "14.369"
@@ -23,6 +23,28 @@
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "living-styria",
+      "label": "Living Styria · Welcome",
+      "path": "packs/living-styria",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OBSERVER"
+      }
+    },
+    {
+      "name": "living-styria-gm",
+      "label": "Living Styria · GM only",
+      "path": "packs/living-styria-gm",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OBSERVER"
+      }
     }
   ],
   "relationships": {
@@ -38,9 +60,9 @@
     ]
   },
   "url": "https://github.com/WorldofStyria/foundry-modules",
-  "manifest": "https://raw.githubusercontent.com/WorldofStyria/foundry-modules/main/manifests/styria-isle-beyond-the-mist/module.json",
-  "download": "https://github.com/WorldofStyria/foundry-modules/releases/download/styria-isle-beyond-the-mist-v1.0.0/styria-isle-beyond-the-mist-v1.0.0.zip",
   "license": "LICENSE.txt",
   "readme": "README.md",
-  "changelog": "https://github.com/WorldofStyria/foundry-modules/releases/tag/styria-isle-beyond-the-mist-v1.0.0"
+  "changelog": "https://github.com/WorldofStyria/foundry-modules/releases/tag/styria-isle-beyond-the-mist-v1.0.1",
+  "manifest": "https://raw.githubusercontent.com/WorldofStyria/foundry-modules/main/manifests/styria-isle-beyond-the-mist/module.json",
+  "download": "https://github.com/WorldofStyria/foundry-modules/releases/download/styria-isle-beyond-the-mist-v1.0.1/styria-isle-beyond-the-mist-v1.0.1.zip"
 }

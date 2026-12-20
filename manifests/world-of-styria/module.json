@@ -2,7 +2,7 @@
   "id": "world-of-styria",
   "title": "World of Styria",
   "description": "World of Styria: The Common Chronicle.",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "compatibility": {
     "minimum": "13.348",
     "verified": "14.369"
@@ -199,6 +199,17 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "living-styria",
+      "label": "Living Styria · Welcome",
+      "path": "packs/living-styria",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "TRUSTED": "OBSERVER",
+        "ASSISTANT": "OBSERVER"
+      }
     }
   ],
   "relationships": {
@@ -214,9 +225,9 @@
     ]
   },
   "url": "https://github.com/WorldofStyria/foundry-modules",
-  "manifest": "https://raw.githubusercontent.com/WorldofStyria/foundry-modules/main/manifests/world-of-styria/module.json",
-  "download": "https://github.com/WorldofStyria/foundry-modules/releases/download/world-of-styria-v1.0.5/world-of-styria-v1.0.5.zip",
   "license": "LICENSE.txt",
   "readme": "README.md",
-  "changelog": "https://github.com/WorldofStyria/foundry-modules/releases/tag/world-of-styria-v1.0.5"
+  "changelog": "https://github.com/WorldofStyria/foundry-modules/releases/tag/world-of-styria-v1.0.6",
+  "manifest": "https://raw.githubusercontent.com/WorldofStyria/foundry-modules/main/manifests/world-of-styria/module.json",
+  "download": "https://github.com/WorldofStyria/foundry-modules/releases/download/world-of-styria-v1.0.6/world-of-styria-v1.0.6.zip"
 }
