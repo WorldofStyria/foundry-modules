@@ -2,16 +2,16 @@
   "id": "styria-beneath-shifting-sands",
   "title": "World of Styria: Beneath the Shifting Sands",
   "description": "A free World of Styria adventure for Pathfinder Second Edition.",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "authors": [
     {
       "name": "Sutton J. Moore"
     }
   ],
   "compatibility": {
-    "maximum": "14.369",
+    "maximum": "14",
     "verified": "14.369",
-    "minimum": "14.369"
+    "minimum": "14"
   },
   "relationships": {
     "systems": [
@@ -43,7 +43,7 @@
       }
     },
     {
-      "label": "Beneath the Shifting Sands \u00c2\u00b7 Credits and Licensing",
+      "label": "Beneath the Shifting Sands · Credits and Licensing",
       "ownership": {
         "PLAYER": "OBSERVER",
         "TRUSTED": "OBSERVER",
@@ -55,7 +55,7 @@
     },
     {
       "name": "gm-library",
-      "label": "Beneath the Shifting Sands \u00c2\u00b7 GM Library",
+      "label": "Beneath the Shifting Sands · GM Library",
       "path": "packs/gm-library",
       "type": "JournalEntry",
       "ownership": {
@@ -66,7 +66,7 @@
     },
     {
       "name": "community",
-      "label": "Beneath the Shifting Sands \u00c2\u00b7 Living Styria",
+      "label": "Beneath the Shifting Sands · Living Styria",
       "path": "packs/community",
       "type": "JournalEntry",
       "ownership": {
@@ -78,8 +78,8 @@
   ],
   "url": "https://github.com/WorldofStyria/foundry-modules",
   "manifest": "https://raw.githubusercontent.com/WorldofStyria/foundry-modules/main/manifests/styria-beneath-shifting-sands/module.json",
-  "download": "https://github.com/WorldofStyria/foundry-modules/releases/download/styria-beneath-shifting-sands-v0.4.4/styria-beneath-shifting-sands-v0.4.4.zip",
+  "download": "https://github.com/WorldofStyria/foundry-modules/releases/download/styria-beneath-shifting-sands-v0.4.5/styria-beneath-shifting-sands-v0.4.5.zip",
   "license": "LICENSE.txt",
   "readme": "README.md",
-  "changelog": "https://github.com/WorldofStyria/foundry-modules/releases/tag/styria-beneath-shifting-sands-v0.4.4"
+  "changelog": "https://github.com/WorldofStyria/foundry-modules/releases/tag/styria-beneath-shifting-sands-v0.4.5"
 }
